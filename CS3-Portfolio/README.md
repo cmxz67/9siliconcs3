@@ -38,4 +38,5 @@
 
 ## Activity 4
 [View my Activity 1 in Polymorphism](https://github.com/cmxz67/9siliconcs3/blob/main/CS3-Portfolio/Quarter%202/sg11_polymorphism.py)
+
 [View my Activity 2 in Polymorphism](https://github.com/cmxz67/9siliconcs3/blob/main/CS3-Portfolio/Quarter%202/sg11_ducktyping.py)
